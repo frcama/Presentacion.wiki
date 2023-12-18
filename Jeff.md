@@ -1,1 +1,35 @@
-Jeff El Besos
+| ![Jeff Bezos](URL_IMAGEN_JEFF_BEZOS)                       | Detalles                                           |
+|------------------------------------------------------------|----------------------------------------------------|
+| **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
+| **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** $XXX mil millones (2022)       |
+| **Empresa Fundada:** Amazon                                | **Cargo Actual:** Fundador y ex CEO de Amazon      |
+| **Twitter:** [@JeffBezos](https://twitter.com/JeffBezos)    | **LinkedIn:** [Perfil de LinkedIn](URL_LINKEDIN_JEFF_BEZOS) |
+
+### Biografía:
+Jeffrey Preston Bezos, conocido como Jeff Bezos, es un emprendedor, inversionista y filántropo estadounidense. Nació el 12 de enero de 1964 en Albuquerque, Nuevo México. Desde joven, mostró un interés apasionado por la tecnología y la innovación.
+
+### Educación y Carrera Inicial:
+Bezos estudió en la Universidad de Princeton, donde se graduó con un título en Ciencias de la Computación e Ingeniería Eléctrica. Después de trabajar en finanzas, fundó Amazon en 1994 en su garaje. La visión inicial de la empresa era ser "La tienda de todo".
+
+### Transformación de Amazon:
+Bajo la dirección de Bezos, Amazon evolucionó de ser una simple librería en línea a convertirse en una de las mayores plataformas de comercio electrónico del mundo. La introducción de servicios como Amazon Prime, Kindle, y Amazon Web Services (AWS) marcó nuevas fronteras.
+
+### Innovación y Tecnología:
+Bezos siempre ha abrazado la innovación y la tecnología. Amazon se ha destacado por adoptar inteligencia artificial, aprendizaje automático y otras tecnologías emergentes para mejorar la experiencia del usuario y la eficiencia operativa.
+
+### Filantropía y Compromiso Social:
+En 2020, Jeff Bezos lanzó el "Fondo Bezos Earth Fund" con una donación inicial de $10 mil millones para abordar problemas relacionados con el cambio climático. Su enfoque filantrópico se centra en iniciativas globales de sostenibilidad.
+
+### Legado y Retiro de Amazon:
+En 2021, Bezos anunció su retiro como CEO de Amazon, pasando el liderazgo a Andy Jassy. Aunque dejó el papel ejecutivo, sigue siendo parte activa de la empresa como Presidente Ejecutivo.
+
+### Más Allá de Amazon:
+Bezos también es propietario del periódico The Washington Post y fundó la compañía aeroespacial Blue Origin, con el objetivo de hacer posible la vida humana más allá de la Tierra.
+
+### Reconocimientos:
+- En 1999, fue nombrado Persona del Año por la revista TIME.
+- Ha sido reconocido por su visión empresarial y contribuciones a la tecnología.
+
+Jeff Bezos ha dejado un impacto duradero en el mundo empresarial y tecnológico, y su legado continúa influyendo en diversas industrias.
+
+Recuerda reemplazar `URL_IMAGEN_JEFF_BEZOS` y `URL_LINKEDIN_JEFF_BEZOS` con las URL de la imagen de Jeff Bezos y su perfil de LinkedIn, respectivamente. Este ejemplo proporciona una visión más profunda de la vida, carrera y legado de Jeff Bezos.
