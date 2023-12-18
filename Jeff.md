@@ -32,4 +32,4 @@ Bezos también es propietario del periódico The Washington Post y fundó la com
 
 Jeff Bezos ha dejado un impacto duradero en el mundo empresarial y tecnológico, y su legado continúa influyendo en diversas industrias.
 
-Recuerda reemplazar `URL_IMAGEN_JEFF_BEZOS` y `URL_LINKEDIN_JEFF_BEZOS` con las URL de la imagen de Jeff Bezos y su perfil de LinkedIn, respectivamente. Este ejemplo proporciona una visión más profunda de la vida, carrera y legado de Jeff Bezos.
+Recuerda reemplazar `[logo]: https://forbes.es/wp-content/uploads/2022/11/jeff-bezos.jpg "Logo Title Text 2"` y `https://es.linkedin.com/showcase/jeff-bezos-newslines` con las URL de la imagen de Jeff Bezos y su perfil de LinkedIn, respectivamente. Este ejemplo proporciona una visión más profunda de la vida, carrera y legado de Jeff Bezos.
