@@ -1,10 +1,9 @@
-<img src ="https://forbes.es/wp-content/uploads/2022/11/jeff-bezos.jpg" width ="400">
-|Jeff                                                        |                                                    |
+| ![Jeff Bezos]()                       | Detalles                                           |
 |------------------------------------------------------------|----------------------------------------------------|
-| **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964     |
-| **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** $XXX mil millones (2022)      |
+| **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
+| **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** $XXX mil millones (2022)       |
 | **Empresa Fundada:** Amazon                                | **Cargo Actual:** Fundador y ex CEO de Amazon      |
-| **Twitter:** [@JeffBezos](https://twitter.com/JeffBezos)    | **LinkedIn:** [Perfil de LinkedIn](URL_LINKEDIN_JEFF_BEZOS) |
+| **Twitter:** [@JeffBezos](https://twitter.com/JeffBezos)    | **LinkedIn:** [Perfil de LinkedIn](https://es.linkedin.com/showcase/jeff-bezos-newslines) |
 
 ### Biografía:
 Jeffrey Preston Bezos, conocido como Jeff Bezos, es un emprendedor, inversionista y filántropo estadounidense. Nació el 12 de enero de 1964 en Albuquerque, Nuevo México. Desde joven, mostró un interés apasionado por la tecnología y la innovación.
@@ -32,4 +31,5 @@ Bezos también es propietario del periódico The Washington Post y fundó la com
 - Ha sido reconocido por su visión empresarial y contribuciones a la tecnología.
 
 Jeff Bezos ha dejado un impacto duradero en el mundo empresarial y tecnológico, y su legado continúa influyendo en diversas industrias.
+
 
