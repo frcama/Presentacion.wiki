@@ -1,4 +1,4 @@
-| ![Jeff](blob:https://web.whatsapp.com/5c0ae54e-caf8-411f-b8db-31f578fb2eff "Logo Tilte text ")  |![amazaon](https://cdn.dribbble.com/users/954572/screenshots/16765270/media/9265ca52c0278b81ce7e656f8f3356ce.gif "Logo Tilte text ")                                        |
+| ![Jeff](https://corporatemaldives.com/wp-content/uploads/2020/08/105815446-1553624918736gettyimages-1078542150.jpeg "Logo Tilte text ")  |![amazaon](https://cdn.dribbble.com/users/954572/screenshots/16765270/media/9265ca52c0278b81ce7e656f8f3356ce.gif "Logo Tilte text ")                                        |
 |------------------------------------------------------------|----------------------------------------------------|
 | **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
 | **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** 170 billones de dolares (2022)       |
