@@ -1,7 +1,7 @@
-| ![Jeff Bezos]()                       | Detalles                                           |
+| ![Jeff](https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_400x400.jpg "Logo Tilte text ")                 | Detalles                                           |
 |------------------------------------------------------------|----------------------------------------------------|
 | **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
-| **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** $XXX mil millones (2022)       |
+| **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** 170 billones de dolares (2022)       |
 | **Empresa Fundada:** Amazon                                | **Cargo Actual:** Fundador y ex CEO de Amazon      |
 | **Twitter:** [@JeffBezos](https://twitter.com/JeffBezos)    | **LinkedIn:** [Perfil de LinkedIn](https://es.linkedin.com/showcase/jeff-bezos-newslines) |
 
