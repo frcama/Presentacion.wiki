@@ -33,3 +33,4 @@ Bezos también es propietario del periódico The Washington Post y fundó la com
 Jeff Bezos ha dejado un impacto duradero en el mundo empresarial y tecnológico, y su legado continúa influyendo en diversas industrias.
 
 
+![firma](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Jeff_Bezos_signature.svg/175px-Jeff_Bezos_signature.svg.png "firma")
