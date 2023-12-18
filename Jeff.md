@@ -1,4 +1,4 @@
-| ![Jeff](https://img.thedailybeast.com/image/upload/c_crop,d_placeholder_euli9k,h_844,w_1500,x_0,y_0/dpr_1.5/c_limit,w_1044/fl_lossy,q_auto/v1557438445/190509-axe-bezos-tease_bfutp7 "Logo Tilte text ")  |![amazaon](https://cdn.dribbble.com/users/954572/screenshots/16765270/media/9265ca52c0278b81ce7e656f8f3356ce.gif "Logo Tilte text ")                                        |
+| ![Jeff](https://img.thedailybeast.com/image/upload/c_crop,d_placeholder_euli9k,h_844,w_1500,x_0,y_0/dpr_1.5/c_limit,w_1044/fl_lossy,q_auto/v1557438445/190509-axe-bezos-tease_bfutp7 "Logo Tilte text ")  |![amazaon](blob:https://web.whatsapp.com/5c0ae54e-caf8-411f-b8db-31f578fb2eff "Logo Tilte text ")                                        |
 |------------------------------------------------------------|----------------------------------------------------|
 | **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
 | **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** 170 billones de dolares (2022)       |
