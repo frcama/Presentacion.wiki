@@ -1,4 +1,4 @@
-| ![Jeff Bezos]:https://forbes.es/wp-content/uploads/2022/11/jeff-bezos.jpg "Logo Title Text 2"                       Detalles                                           |
+<img src ="https://forbes.es/wp-content/uploads/2022/11/jeff-bezos.jpg" width ="400">
 |------------------------------------------------------------|----------------------------------------------------|
 | **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
 | **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** $XXX mil millones (2022)       |
