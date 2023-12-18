@@ -1,4 +1,4 @@
-| ![Jeff](https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_400x400.jpg "Logo Tilte text ")                 | Detalles                                           |
+| ![Jeff](https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_400x400.jpg "Logo Tilte text ")  |![amazaon](https://static.vecteezy.com/system/resources/previews/014/018/561/non_2x/amazon-logo-on-transparent-background-free-vector.jpg "Logo Tilte text ")                                        |
 |------------------------------------------------------------|----------------------------------------------------|
 | **Nombre Completo:** Jeffrey Preston Bezos                   | **Fecha de Nacimiento:** 12 de enero de 1964       |
 | **Lugar de Nacimiento:** Albuquerque, Nuevo México, EE. UU. | **Fortuna Actual:** 170 billones de dolares (2022)       |
